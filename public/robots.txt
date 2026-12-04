@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ncrp.rjryt.com/sitemap.xml

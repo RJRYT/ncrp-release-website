@@ -24,7 +24,7 @@ export const projects: Project[] = [
     status: "Release preparation",
     version: "V7.01.03 documented",
     icon: "terminal",
-    repo: null,
+    repo: "https://github.com/RJRYT/NewCityRP",
     features: [
       "Player registration, login and spawn selection",
       "Inventory with weight and slot limits",

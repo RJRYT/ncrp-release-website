@@ -7,6 +7,21 @@ export default defineConfig({
   build: {
     outDir: "dist",
     sourcemap: false,
-    cssCodeSplit: true
-  }
+    cssCodeSplit: true,
+    rollupOptions: {
+      input: {
+        main: "index.html",
+      },
+    },
+  },
+  resolve: {
+    alias: [
+      { find: "@", replacement: "/src" },
+      { find: "@components", replacement: "/src/components" },
+      { find: "@pages", replacement: "/src/pages" },
+      { find: "@hooks", replacement: "/src/hooks" },
+      { find: "@utils", replacement: "/src/utils" },
+    ],
+  },
 });
+

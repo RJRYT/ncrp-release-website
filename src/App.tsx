@@ -11,6 +11,8 @@ import { Docs } from "./pages/Docs";
 import { DocDetail } from "./pages/DocDetail";
 import { Releases } from "./pages/Releases";
 import { License } from "./pages/License";
+import { Developers } from "./pages/Developers";
+import { Codroid } from "./pages/Codroid";
 import { NotFound } from "./pages/NotFound";
 
 export interface AppProps {
@@ -38,6 +40,10 @@ export function App({ initialPath = "/" }: AppProps): React.ReactElement {
     page = <Releases />;
   } else if (path === "/license") {
     page = <License />;
+  } else if (path === "/developers") {
+    page = <Developers />;
+  } else if (path === "/codroid") {
+    page = <Codroid />;
   } else {
     page = <NotFound />;
   }

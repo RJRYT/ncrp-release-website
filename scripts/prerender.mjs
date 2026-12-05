@@ -75,12 +75,25 @@ const routeMeta = {
     type: "article",
     section: "License",
   },
+  "/developers": {
+    title: "Development Team — NCRP",
+    description: "Meet the developers and owners behind the NCRP Legacy Project and the CODROID DEVELOPERS team.",
+    type: "article",
+    section: "Team",
+  },
+  "/codroid": {
+    title: "CODROID DEVELOPERS — NCRP",
+    description: "Redirecting to the CODROID DEVELOPERS Discord server.",
+    type: "website",
+    section: "Team",
+  },
 };
 
 const routes = [
   "/", "/about", "/projects", "/projects/gamemode", "/projects/ucp",
   "/projects/launcher", "/docs", "/docs/gamemode", "/docs/ucp",
   "/docs/launcher", "/releases", "/license",
+  "/developers", "/codroid",
 ];
 
 const siteUrl = "https://ncrp.rjryt.com";
@@ -132,50 +145,50 @@ try {
       `<script type="application/ld+json">${jsonLd}</script></head>`
     );
 
-    html = html.replace(/<title>.*?<\/title>/, `<title>${meta.title}</title>`);
+    html = html.replace(/<title>.*?<\/title>/s, `<title>${meta.title}</title>`);
     html = html.replace(
-      /<meta name="description" content="[^"]*"\s*\/>/,
-      `<meta name="description" content="${meta.description}" />`
+      /(<meta name="description"\s+content=")[^"]*(")/,
+      `$1${meta.description}$2`
     );
     html = html.replace(
-      /<meta property="og:title" content="[^"]*"\s*\/>/,
-      `<meta property="og:title" content="${meta.title}" />`
+      /(<meta property="og:title"\s+content=")[^"]*(")/,
+      `$1${meta.title}$2`
     );
     html = html.replace(
-      /<meta property="og:description" content="[^"]*"\s*\/>/,
-      `<meta property="og:description" content="${meta.description}" />`
+      /(<meta property="og:description"\s+content=")[^"]*(")/,
+      `$1${meta.description}$2`
     );
     html = html.replace(
-      /<meta property="og:type" content="[^"]*"\s*\/>/,
-      `<meta property="og:type" content="${meta.type}" />`
+      /(<meta property="og:type"\s+content=")[^"]*(")/,
+      `$1${meta.type}$2`
     );
     html = html.replace(
-      /<meta property="og:url" content="[^"]*"\s*\/>/,
-      `<meta property="og:url" content="${siteUrl}${route}" />`
+      /(<meta property="og:url"\s+content=")[^"]*(")/,
+      `$1${siteUrl}${route}$2`
     );
     html = html.replace(
-      /<meta property="og:image" content="[^"]*"\s*\/>/,
-      `<meta property="og:image" content="${siteUrl}${ogImage}" />`
+      /(<meta property="og:image"\s+content=")[^"]*(")/,
+      `$1${siteUrl}${ogImage}$2`
     );
     html = html.replace(
-      /<meta name="twitter:card" content="[^"]*"\s*\/>/,
-      `<meta name="twitter:card" content="summary_large_image" />`
+      /(<meta name="twitter:card"\s+content=")[^"]*(")/,
+      `$1summary_large_image$2`
     );
     html = html.replace(
-      /<meta name="twitter:title" content="[^"]*"\s*\/>/,
-      `<meta name="twitter:title" content="${meta.title}" />`
+      /(<meta name="twitter:title"\s+content=")[^"]*(")/,
+      `$1${meta.title}$2`
     );
     html = html.replace(
-      /<meta name="twitter:description" content="[^"]*"\s*\/>/,
-      `<meta name="twitter:description" content="${meta.description}" />`
+      /(<meta name="twitter:description"\s+content=")[^"]*(")/,
+      `$1${meta.description}$2`
     );
     html = html.replace(
-      /<meta name="twitter:image" content="[^"]*"\s*\/>/,
-      `<meta name="twitter:image" content="${siteUrl}${ogImage}" />`
+      /(<meta name="twitter:image"\s+content=")[^"]*(")/,
+      `$1${siteUrl}${ogImage}$2`
     );
     html = html.replace(
-      /<link rel="canonical" href="[^"]*"\s*\/>/,
-      `<link rel="canonical" href="${siteUrl}${route === "/" ? "/" : route}" />`
+      /(<link rel="canonical"\s+href=")[^"]*(")/,
+      `$1${siteUrl}${route === "/" ? "/" : route}$2`
     );
     const output =
       route === "/"

@@ -52,7 +52,7 @@ export function Footer() {
         </div>
       </div>
       <div className="footer-bottom">
-        <span>
+        <span suppressHydrationWarning>
           © {new Date().getFullYear()} NCRP Legacy Project. Original credits
           belong to their respective contributors.
         </span>

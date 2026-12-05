@@ -49,11 +49,18 @@ npm run build
 
 ## License & Attribution
 
-The website code is provided for preservation purposes. The underlying NCRP projects (gamemode, UCP, Android launcher) have separate license positions that must be reconciled by their rights holders before public source release.
+All three NCRP projects (gamemode, UCP, Android launcher) are licensed under the **GNU Affero General Public License (AGPL)**.
 
-- **Gamemode**: All rights reserved
-- **UCP**: ISC
-- **Android Launcher**: MIT
+Developed by **CODROID DEVELOPERS**  
+Discord: https://discord.gg/XcsZXk6uFF
+
+### Owners & Developers
+
+| Name | Profile |
+|------|---------|
+| RJRYT | https://rjryt.com/ |
+| BO$$ | https://cruz-gaming.github.io/ |
+| LOKO | https://aswinvlunreal.github.io/ |
 
 This website does not use GTA/SA-MP logos and does not imply endorsement by Rockstar Games or the SA-MP team.
 

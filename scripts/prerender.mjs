@@ -198,6 +198,13 @@ try {
     await writeFile(output, html);
     console.log(`prerendered ${route} -> ${output}`);
   }
+
+  // GitHub Pages fallback: serve the SPA shell for unknown routes.
+  const notFoundHtml = template
+    .replace("<!--app-html-->", render("/"))
+    .replace(/<title>.*?<\/title>/s, "<title>Lost in the city? — NCRP</title>");
+  await writeFile("dist/404.html", notFoundHtml);
+  console.log("prerendered 404 fallback -> dist/404.html");
 } finally {
   await server.close();
 }

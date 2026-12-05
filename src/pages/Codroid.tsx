@@ -20,7 +20,8 @@ export function Codroid(): React.ReactElement {
         kicker="CODROID DEVELOPERS"
         title={
           <>
-            Join the<br />
+            Join the
+            <br />
             <em>community.</em>
           </>
         }

@@ -12,5 +12,7 @@ if (!rootElement) {
 if (rootElement.children.length > 0) {
   hydrateRoot(rootElement, <App initialPath={window.location.pathname} />);
 } else {
-  createRoot(rootElement).render(<App initialPath={window.location.pathname} />);
+  createRoot(rootElement).render(
+    <App initialPath={window.location.pathname} />,
+  );
 }

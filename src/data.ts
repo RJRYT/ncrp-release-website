@@ -4,7 +4,7 @@ export const site: Site = {
   name: "New City Roleplay",
   short: "NCRP",
   url: "https://ncrp.rjryt.com",
-  githubProfile: "https://github.com/RJRYT",
+  githubProfile: "https://github.com/RJRYT/ncrp-release-website",
   tagline: "An era ends. The code lives on.",
   description:
     "A preserved roleplay ecosystem, opened up for developers to explore, learn from and build upon.",
@@ -228,4 +228,6 @@ export const navItems: NavItem[] = [
   { label: "Projects", href: "/projects" },
   { label: "Documentation", href: "/docs" },
   { label: "Releases", href: "/releases" },
+  { label: "Developers", href: "/developers" },
+  { label: "CODROID", href: "/codroid" },
 ];

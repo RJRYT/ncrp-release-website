@@ -27,6 +27,8 @@ export function Footer() {
             <Link href="/about">The legacy</Link>
             <Link href="/projects">Projects</Link>
             <Link href="/docs">Documentation</Link>
+            <Link href="/developers">Developers</Link>
+            <Link href="/codroid">CODROID</Link>
           </div>
           <div>
             <b>PROJECTS</b>

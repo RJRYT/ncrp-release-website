@@ -41,7 +41,8 @@ export function Developers(): React.ReactElement {
         kicker="DEVELOPMENT TEAM"
         title={
           <>
-            Hands behind the<br />
+            Hands behind the
+            <br />
             <em>project.</em>
           </>
         }
@@ -50,7 +51,11 @@ export function Developers(): React.ReactElement {
       <section className="section">
         <div className="container">
           <Eyebrow>DEVELOPMENT TEAM</Eyebrow>
-          <h2>The people<br /><em>who built it.</em></h2>
+          <h2>
+            The people
+            <br />
+            <em>who built it.</em>
+          </h2>
           <p>
             NCRP was built and maintained by CODROID DEVELOPERS, a team of
             dedicated developers and owners who brought the San Andreas
@@ -82,11 +87,15 @@ export function Developers(): React.ReactElement {
             <div>
               <b>Join the community.</b>
               <p>
-                Connect with the CODROID DEVELOPERS team on Discord for
-                support, updates, and discussion.
+                Connect with the CODROID DEVELOPERS team on Discord for support,
+                updates, and discussion.
               </p>
             </div>
-            <Link href="https://discord.gg/XcsZXk6uFF" external className="button button-accent">
+            <Link
+              href="https://discord.gg/XcsZXk6uFF"
+              external
+              className="button button-accent"
+            >
               Join Discord <ArrowUpRight size={16} aria-hidden="true" />
             </Link>
           </div>

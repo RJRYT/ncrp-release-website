@@ -188,7 +188,7 @@ try {
     );
     html = html.replace(
       /(<link rel="canonical"\s+href=")[^"]*(")/,
-      `$1${siteUrl}${route === "/" ? "/" : route}$2`
+      `$1${siteUrl}${route === "/" ? "/" : route + "/"}$2`
     );
     const output =
       route === "/"
